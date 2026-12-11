@@ -32,6 +32,7 @@ In terms of applications, I am interested in astronomy and audio processing.
 * Audio processing: music source separation, speech enhancement.
 * Previously: music recommendation, audio restoration.
 
+I am the main organizer of the [ANGE workshop](https://project.inria.fr/ange/) (*Astronomie Numérique dans le Grand Est*), whose first edition was held at the Inria Center in Nancy on Dec. 7th, 2026.
 
 Short Bio
 ======
